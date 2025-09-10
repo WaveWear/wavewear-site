@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WaveWear - Moderna Odeća i Patike</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #fafafa;
+    color: #333;
+  }
+
+  /* Header */
+  header {
+    background-color: #222831;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  header h1 {
+    color: #00adb5;
+    font-weight: 700;
+    font-size: 1.8rem;
+    cursor: default;
+  }
+
+  nav {
+    display: flex;
+    gap: 25px;
+  }
+
+  nav a {
+    color: #eeeeee;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    position: relative;
+  }
+
+  nav a:hover,
+  nav a.active {
+    background-color: #00adb5;
+    color: #222831;
+  }
+
+  /* Hero Section */
+  .hero {
+    background: url('https://images.unsplash.com/photo-1520975913312-d6c3f318865b?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+    color: white;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.7);
+  }
+
+  .hero p {
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+    text-shadow: 0 3px 7px rgba(0,0,0,0.6);
+  }
+
+  .btn-primary {
+    background-color: #00adb5;
+    color: #222831;
+    padding: 15px 45px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 40px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,173,181,0.5);
+    transition: background-color 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: #008a8f;
+  }
+
+  /* Section Titles */
+  h2.section-title {
+    text-align: center;
+    margin: 60px 0 30px;
+    font-size: 2.5rem;
+    color: #222831;
+  }
+
+  /* Products container */
+  .products-container {
+    max-width: 1100px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+  }
+
+  /* Product card */
+  .product {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+  }
+
+  .product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .product-info h3 {
+    color: #00adb5;
+    margin-bottom: 10px;
+  }
+
+  .product-info p {
+    color: #555;
+    font-size: 0.95rem;
+    flex-grow: 1;
+  }
+
+  /* Footer */
+  footer {
+    background-color: #222831;
+    color: #eee;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .hero h2 {
+      font-size: 2rem;
+    }
+
+    .hero p {
+      font-size: 1rem;
+    }
+
+    nav {
+      gap: 15px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>WaveWear</h1>
+  <nav>
+    <a href="#patike" class="active">Patike</a>
+    <a href="#majice">Majice</a>
+    <a href="#donji-deo">Donji deo</a>
+    <a href="#duksovi">Duksevi</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>WaveWear - Stil i Udobnost za Svaki Dan</h2>
+  <p>Pronađite svoje omiljene patike i garderobu koja prati vaš tempo.</p>
+  <button class="btn-primary" onclick="document.getElementById('patike').scrollIntoView({behavior:'smooth'})">Pogledaj Patike</button>
+</section>
+
+<!-- Patike -->
+<section id="patike">
+  <h2 class="section-title">Patike</h2>
+  <div class="products-container">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Patike" />
+      <div class="product-info">
+        <h3>Patike</h3>
+        <p>Bezvremenski dizajn i vrhunska udobnost za svaki dan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Majice -->
+<section id="majice">
+  <h2 class="section-title">Majice</h2>
+  <div class="products-container">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Crna majica" />
+      <div class="product-info">
+        <h3>Majice</h3>
+        <p>Obična crna majica, savršena za svaki dan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Donji deo (trenerke) -->
+<section id="donji-deo">
+  <h2 class="section-title">Donji deo</h2>
+  <div class="products-container">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="Donji deo" />
+      <div class="product-info">
+        <h3>Donji deo</h3>
+        <p>Udobne trenerke za opuštene trenutke i trening.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Duksevi -->
+<section id="duksovi">
+  <h2 class="section-title">Duksevi</h2>
+  <div class="products-container">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=600&q=80" alt="Duks Basic" />
+      <div class="product-info">
+        <h3>Duks Basic</h3>
+        <p>Klasika za svaki dan - udoban i topao duks.</p>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?auto=format&fit=crop&w=600&q=80" alt="Duks Zip" />
+      <div class="product-info">
+        <h3>Duks Zip</h3>
+        <p>Duks sa rajsferšlusom, praktičan i moderan.</p>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542068829-1115d4e1e9d8?auto=format&fit=crop&w=600&q=80" alt="Duks Hoodie" />
+      <div class="product-info">
+        <h3>Duks Hoodie</h3>
+        <p>Duks sa kapuljačom, idealan za hladne dane.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section id="kontakt" style="max-width: 600px; margin: 0 auto 60px; padding: 20px;">
+  <h2 class="section-title">Kontaktirajte nas</h2>
+  <form style="display: flex; flex-direction: column; gap: 15px;">
+    <input type="text" placeholder="Vaše ime" required style="padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem;" />
+    <input type="email" placeholder="Vaš email" required style="padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem;" />
+    <textarea placeholder="Vaša poruka" rows="5" required style="padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem;"></textarea>
+    <button type="submit" class="btn-primary" style="width: fit-content;">Pošalji poruku</button>
+  </form>
+</section>
+
+<footer>
+  &copy; 2025 WaveWear. Sva prava zadržana.
+</footer>
+
+<script>
+  // Markiranje aktivnog linka u meniju dok skroluješ
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('nav a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 80;
+      const sectionHeight = section.clientHeight;
+      if(pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight){
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if(link.getAttribute('href') === '#' + current){
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
